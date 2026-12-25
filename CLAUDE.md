@@ -24,7 +24,7 @@ Owner: BJ (GitHub `jerrekt`). Sister sites: `jerrekt/seapot-bar` (staff bar guid
 - Public access: Cloudflare Tunnel `seapot-menu-sj` (locally managed — routes live in `/etc/cloudflared/config.yml` on CT 202, not the dashboard). Catch-all `http_status:404` must stay last.
 
 ## History
-- Before this repo, deploys were manual `scp` to `root@10.0.0.177:/var/www/html/` (CT 202's IP). `setup.sh` backs that copy up to `/root/menu-backup-<date>`; don't deploy that way anymore.
+- Before this repo, deploys were manual `scp` to `/var/www/html/` on CT 202 (its address is in the vault, `private/seapot-hosting.md`). `setup.sh` backs that copy up to `/root/menu-backup-<date>`; don't deploy that way anymore.
 - The old separate `/branden/index.html` (old prices/layout) was replaced by the `PICKS` overlay.
 
 ## Gotchas
