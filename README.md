@@ -21,7 +21,7 @@ Picks lunch vs dinner from Pacific time (not the phone's timezone):
 No holiday handling yet — lunch card still shows on weekday holidays.
 
 ## Deploy
-Hosted on SJ Proxmox CT 202 `menu-server` (`10.0.0.177`), nginx, public via Cloudflare Tunnel `seapot-menu-sj`.
+Hosted on SJ Proxmox CT 202 `menu-server`, nginx, public via Cloudflare Tunnel `seapot-menu-sj`.
 A systemd timer pulls `main` every minute and applies changes — **push to deploy** (no more scp).
 nginx sends `Cache-Control: no-cache` so updates show immediately.
 
